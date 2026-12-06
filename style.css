@@ -1,0 +1,62 @@
+:root {
+  --background: #729774;
+  --heading: #DBCC79;
+  --text: #342032;
+}
+
+body {
+  width: 70%;
+  margin: 12px auto 40px;
+  background-color: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* Preserve the template header's 100% width and original 960:300 ratio. */
+.portfolio-header { position: relative; line-height: 0; }
+#header {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 960 / 300;
+  object-fit: cover;
+  object-position: center bottom;
+}
+.portfolio-header h1 {
+  position: absolute;
+  left: 3%;
+  top: 42%;
+  margin: 0;
+  padding: 0 1.5%;
+  width: 60%;
+  min-height: 27%;
+  box-sizing: border-box;
+  background: transparent;
+  color: var(--heading);
+  -webkit-text-stroke: 1px #342032;
+  paint-order: stroke fill;
+  text-shadow: -1px -1px 0 #342032, 1px -1px 0 #342032,
+               -1px 1px 0 #342032, 1px 1px 0 #342032,
+               0 2px 4px #342032;
+  font-size: 4.62vw;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+h2, h3 { color: var(--heading); line-height: 1.25; }
+h2 { font-size: 1.75rem; margin: 0 0 24px; }
+h3 { font-size: 1.15rem; margin: 24px 0 12px; }
+section { padding: 32px 0; }
+p { max-width: 75ch; margin: 12px 0; }
+.artwork { display: block; max-width: 100%; height: auto; }
+figure { margin: 0 0 28px; }
+figcaption { margin-top: 8px; font-size: 0.9rem; }
+hr { border: 0; border-top: 1px solid #334d3b; margin: 0; }
+a { color: var(--text); text-underline-offset: 4px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--text); outline-offset: 5px; }
+#footer { padding: 20px; margin-bottom: 2px; text-align: center; }
+#footer p { max-width: none; }
+.footer-note { font-size: 0.875rem; }
